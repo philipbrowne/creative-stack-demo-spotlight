@@ -77,13 +77,13 @@ export interface SiteConfig {
  * Update these values for each client deployment
  */
 export const siteConfig: SiteConfig = {
-  name: "Alex Morgan",
-  title: "Alex Morgan | Actor",
+  name: "Sofia Martinez",
+  title: "Sofia Martinez | Actor",
   bio: "New York-based actor with credits in film, television, and theater. Known for bringing depth and authenticity to complex characters across drama and comedy.",
   tagline: "Actor & Storyteller",
   role: ["Actor", "Singer", "Voice Artist"],
   location: "New York, NY",
-  url: "https://spotlight.vercel.app",
+  url: "https://spotlight-ten-phi.vercel.app",
   ogImage: "/images/og-image.jpg",
   theme: "noir-gold", // Spotlight archetype default theme
   resumeUrl: "/resume.pdf",
