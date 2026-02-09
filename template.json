@@ -1,0 +1,28 @@
+{
+  "id": "spotlight",
+  "name": "Spotlight",
+  "description": "Professional portfolio template designed for actors, performers, and theater professionals. Features split-screen hero, industry-standard resume grid, and video reel showcase.",
+  "structure": "spotlight",
+  "style": "dramatic",
+  "version": "1.0.0",
+  "inspiration": ["Playbill", "Netflix", "IMDbPro"],
+  "bestFor": ["actors", "musical-theater", "voice-over-artists", "performers"],
+  "features": [
+    "split-screen-hero",
+    "resume-grid",
+    "video-reel-showcase",
+    "imdb-integration",
+    "headshot-gallery",
+    "contact-form",
+    "theme-switcher",
+    "broadway-categories"
+  ],
+  "routes": ["/", "/about", "/resume", "/reel", "/gallery", "/contact"],
+  "recommendedThemes": [
+    "noir-gold",
+    "obsidian-amber",
+    "midnight-silver",
+    "charcoal-coral"
+  ],
+  "uniqueComponents": ["SplitScreenHero", "ResumeGrid", "VideoReel"]
+}

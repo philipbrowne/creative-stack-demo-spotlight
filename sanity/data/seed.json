@@ -1,0 +1,278 @@
+{
+  "_version": "1.0.0",
+  "_description": "Seed data for Demo Artist's Creative Stack site",
+  "_instructions": "Import this file using: sanity dataset import sanity/data/seed.json production",
+  "documents": [
+    {
+      "_id": "siteSettings",
+      "_type": "siteSettings",
+      "siteName": "Demo Artist",
+      "tagline": "Creative Professional",
+      "location": "New York, NY",
+      "contactEmail": "demo@creative-stack.dev",
+      "defaultTheme": "gold",
+      "socialLinks": {
+        "instagram": "",
+        "twitter": "",
+        "youtube": "",
+        "linkedin": "",
+        "github": "",
+        "tiktok": "",
+        "spotify": "",
+        "imdb": ""
+      },
+      "heroImage": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=1920&q=80",
+        "alt": "Stage lighting at a concert - replace with your own hero image"
+      },
+      "servicesHeroImage": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&q=80",
+        "alt": "Professional workspace - replace with your own services banner"
+      },
+      "footerText": "© {year} Demo Artist. All rights reserved."
+    },
+    {
+      "_id": "about",
+      "_type": "about",
+      "headline": "Demo Artist — Creative Professional",
+      "headshot": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1600&q=80",
+        "alt": "Professional headshot of Demo Artist - replace with your own photo"
+      },
+      "heroImage": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=1920&q=80",
+        "alt": "Artistic backdrop - replace with your own about page banner"
+      },
+      "fullBio": [
+        {
+          "_type": "block",
+          "_key": "intro",
+          "style": "normal",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "span1",
+              "text": "Demo Artist is a creative professional based in New York, NY."
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "body",
+          "style": "normal",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "span2",
+              "text": "Update this bio in Sanity Studio to tell your story and connect with your audience. You can add multiple paragraphs, links, and formatting to create a compelling narrative."
+            }
+          ]
+        }
+      ],
+      "resumeSections": [
+        {
+          "_type": "resumeSection",
+          "_key": "section1",
+          "sectionTitle": "Experience",
+          "items": [
+            {
+              "_type": "resumeItem",
+              "_key": "exp1",
+              "title": "Sample Role or Project",
+              "organization": "Sample Organization",
+              "year": "2026",
+              "description": "Add your professional experience here. Edit in Sanity Studio."
+            },
+            {
+              "_type": "resumeItem",
+              "_key": "exp2",
+              "title": "Another Role or Project",
+              "organization": "Another Organization",
+              "year": "2025"
+            }
+          ]
+        },
+        {
+          "_type": "resumeSection",
+          "_key": "section2",
+          "sectionTitle": "Training & Education",
+          "items": [
+            {
+              "_type": "resumeItem",
+              "_key": "edu1",
+              "title": "Degree or Certificate",
+              "organization": "University or Institution",
+              "year": "2022"
+            }
+          ]
+        }
+      ],
+      "skills": [
+        "Performance",
+        "Teaching",
+        "Collaboration"
+      ],
+      "careerStart": 2021
+    },
+    {
+      "_id": "home",
+      "_type": "home",
+      "title": "Home",
+      "heroTitle": "Welcome",
+      "heroSubtitle": "Creative Professional",
+      "ctaText": "Get in Touch",
+      "ctaLink": "/contact"
+    },
+    {
+      "_id": "sample-event-1",
+      "_type": "event",
+      "title": "Sample Performance",
+      "slug": {
+        "_type": "slug",
+        "current": "sample-performance"
+      },
+      "date": "2026-05-10T02:00:00.000Z",
+      "venue": "Sample Venue",
+      "venueAddress": "New York, NY",
+      "isFeatured": true,
+      "description": "This is a sample event. Replace with your actual performances and appearances."
+    },
+    {
+      "_id": "sample-service-1",
+      "_type": "service",
+      "title": "Consultation",
+      "slug": {
+        "_type": "slug",
+        "current": "consultation"
+      },
+      "shortDescription": "One-on-one consultation sessions tailored to your needs.",
+      "icon": "star",
+      "features": [
+        "Personalized approach",
+        "Expert guidance",
+        "Flexible scheduling"
+      ],
+      "isActive": true,
+      "featured": true,
+      "order": 1
+    },
+    {
+      "_id": "sample-service-2",
+      "_type": "service",
+      "title": "Workshop",
+      "slug": {
+        "_type": "slug",
+        "current": "workshop"
+      },
+      "shortDescription": "Interactive group workshops for skill development.",
+      "icon": "users",
+      "features": [
+        "Hands-on learning",
+        "Small group setting",
+        "Practical exercises"
+      ],
+      "isActive": true,
+      "featured": true,
+      "order": 2
+    },
+    {
+      "_id": "sample-credit-1",
+      "_type": "credit",
+      "title": "Sample Project",
+      "role": "Creative",
+      "year": 2026,
+      "category": "Concert",
+      "organization": "Sample Organization"
+    },
+    {
+      "_id": "sample-gallery-1",
+      "_type": "gallery",
+      "title": "Professional Headshot",
+      "slug": {
+        "_type": "slug",
+        "current": "professional-headshot"
+      },
+      "image": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=1600&q=80",
+        "alt": "Professional headshot - replace with your own photo"
+      },
+      "category": "headshot",
+      "caption": "Professional headshot for marketing materials."
+    },
+    {
+      "_id": "sample-gallery-2",
+      "_type": "gallery",
+      "title": "Performance Shot",
+      "slug": {
+        "_type": "slug",
+        "current": "performance-shot"
+      },
+      "image": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=1600&q=80",
+        "alt": "Performance shot - replace with your own photo"
+      },
+      "category": "performance",
+      "caption": "Live performance capture."
+    },
+    {
+      "_id": "sample-gallery-3",
+      "_type": "gallery",
+      "title": "Behind the Scenes",
+      "slug": {
+        "_type": "slug",
+        "current": "behind-the-scenes"
+      },
+      "image": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1600&q=80",
+        "alt": "Behind the scenes - replace with your own photo"
+      },
+      "category": "behind-the-scenes",
+      "caption": "A glimpse into the creative process."
+    },
+    {
+      "_id": "sample-press-1",
+      "_type": "pressItem",
+      "title": "Featured in Sample Publication",
+      "publication": "Sample Magazine",
+      "date": "2026-02-09",
+      "excerpt": "A brief excerpt or quote from the press coverage."
+    },
+    {
+      "_id": "contact",
+      "_type": "contact",
+      "headline": "Let's Work Together",
+      "subheadline": "Whether you're looking for a collaborator, instructor, or just want to say hello, I'd love to hear from you.",
+      "heroImage": {
+        "_type": "image",
+        "_sanityAsset": "image@https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1920&q=80",
+        "alt": "Creative workspace - replace with your own contact page banner"
+      },
+      "formSettings": {
+        "title": "Send a Message",
+        "buttonText": "Send Message",
+        "successMessage": "Thank you for your message! I'll get back to you as soon as possible.",
+        "inquiryTypes": [
+          "General Inquiry",
+          "Booking Request",
+          "Collaboration",
+          "Lesson Inquiry",
+          "Other"
+        ]
+      },
+      "expectations": [
+        "Confirmation email within 24 hours",
+        "Detailed response to your inquiry",
+        "Clear next steps for collaboration"
+      ],
+      "useSiteSettingsSocials": true
+    }
+  ],
+  "assets": []
+}

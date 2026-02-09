@@ -1,0 +1,19 @@
+{
+  "name": "Demo Artist",
+  "short_name": "DA",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#d4af37",
+  "background_color": "#050505",
+  "display": "standalone"
+}

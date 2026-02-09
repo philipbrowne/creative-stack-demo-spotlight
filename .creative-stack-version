@@ -1,0 +1,14 @@
+{
+  "createdAt": "2026-02-09T20:51:47.086Z",
+  "cliVersion": "1.0.0",
+  "template": {
+    "id": "spotlight",
+    "structure": "spotlight",
+    "style": "warm"
+  },
+  "client": {
+    "name": "Demo Artist",
+    "slug": "demoartist"
+  },
+  "coreVersion": "1.0.0"
+}
